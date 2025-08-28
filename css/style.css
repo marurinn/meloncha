@@ -1,0 +1,300 @@
+
+/* ━━━━━━━━━━━━━━━━━━━━━ Website effects ━━━━━━━━━━━━━━━━━━━━━ */
+body {
+  transform: translateY(-50px); /* start above the screen */
+  animation: pageSlideDown 1s ease-out forwards; /* 1s animation */
+}
+
+@keyframes pageSlideDown {
+  from { opacity: 0.8; transform: translateY(-15px); } /* slight aniamtion sliding down with fade in from top of screen when opening */
+  to { opacity: 1; transform: translateY(0); } /* Stops slide to position */
+}
+/* ━━━━━━━━━━━━━━━━━━━━━ Header ━━━━━━━━━━━━━━━━━━━━━ */
+header {
+  background: #c4c1b4;
+  color: white;
+  display: flex;          /* Enable flexbox */
+  align-items: center;    /* Vertically center logo & banner */
+  justify-content: flex-start; /* Align items to the left */
+  padding: 16px;
+}
+
+.logo {
+  width: 200px;
+  margin-right: 16px; /* Space between logo and banner */
+}
+
+.banner {
+  flex-grow: 1; /* make banner take remaining space */
+  max-height: 200px;
+  object-fit: cover;
+}
+/* ━━━━━━━━━━━━━━━━━━━━━ Navigation ━━━━━━━━━━━━━━━━━━━━━ */
+nav {
+  background: #7b9e38;
+  padding: 16px;
+  text-align: center;
+}
+
+.btn {
+  border: 2px solid white;
+  border-radius: 15px;
+  background-color: #7b9e38;
+  color: white;
+  padding: 9px 18px;
+  font-size: 16px;
+  cursor: pointer; /* changes the cursor to a hand */
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 96px; /* spaces between each button */
+  font-size: 17.5px; /* bigger text */
+  padding: 8px 18px;
+  border: 2px solid white; /* white outline */
+  border-radius: 20px; /* curvy edges :P */
+  transition:  0.5s, color 0.5s;
+}
+
+nav a:hover {
+  background: white; /* chnages button to white on hover */
+  color: #7b9e38; /* with green text inst of white */          
+}
+/* ━━━━━━━━━━━━━━━━━━━━━ Main ━━━━━━━━━━━━━━━━━━━━━ */
+main {
+  max-width: 900px;
+  margin: 32px auto;
+  padding: 16px;
+  background: #c4c1b4;
+  border-radius: 5px;
+  color: #645c53; /* new text color */
+}
+
+hr {
+  border-top: 5px #645c53;
+
+}
+.melon-cha {
+   color: #739b53;
+}
+
+.content {
+  display: flex;
+  align-items: center;
+  gap: 32px; /* space between text and image */
+}
+
+.content .text {
+  flex: 1; /* text takes available space */
+}
+
+.content .image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.content .image img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+/* ━━━━━━━━━━━━━━━━━━━━━ Gallery ━━━━━━━━━━━━━━━━━━━━━ */
+.gallery-title {
+  text-align: center;
+  font-size: 28px; 
+  margin-bottom: 20px; /* spave between word and image */
+}
+
+.gallery-bread {
+  display: flex;
+  gap: 48px; /* space between items */
+  padding: 16px;
+  scroll-snap-type: x mandatory; /* smooth snapping */
+}
+
+.gallery-item {
+  flex: 0 0 auto; /* stop from shrinking */
+  text-align: center;
+  scroll-snap-align: start;
+}
+
+/* more space between the image and divider */
+.gallery-item hr {
+  width: 80%;
+  margin: 20px auto; 
+}
+
+.gallery-item img {
+  max-width: 250px;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px #525252; /* shadow behind image */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer; /* changes the cursor to a hand */
+}
+
+.gallery-item img:hover {
+  transform: scale(1.03); /* makes image alittrle bigger on hover */
+  box-shadow: 0 6px 12px #222222; /* stronger shadow behind image */
+}
+/* ━━━━━━━━━━━━━━━━━━━━━ Modals for gallery ━━━━━━━━━━━━━━━━━━━━━ */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  padding-top: 40px;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: #000000CC;
+  text-align: center;
+}
+
+/* makes the images visible */
+.modal:target {
+  display: block;
+}
+
+/* displays the image in larger scale */
+.modal img {
+  max-width: 95%;
+  max-height: 95%; 
+  border-radius: 10px;
+  box-shadow: 0 6px 16px #1d1d1d1c;
+}
+
+/* Close button */
+.close {
+  position: absolute;
+  top: 20px;
+  right: 40px;
+  color: white;
+  font-size: 40px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.close:hover {
+  color: #b9b7b7; /* chnages the colour on hover */
+}
+/* ━━━━━━━━━━━━━━━━━━━━━ Contacts ━━━━━━━━━━━━━━━━━━━━━ */
+.contact-us {
+  text-align: center;
+  font-size: 28px; 
+  margin-bottom: 20px; /* space between word and image */
+}
+
+form {
+  display: flex;
+  flex-direction: column; /* each part of form put into rows */
+  gap: 10px; /* space between each row */
+  max-width: 400px; /* width of the overall form */
+  margin: 20px auto; /* puts form on the centre */
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* makes font in bold */
+form label {
+  font-weight: bold;
+}
+
+form input[type="text"], /* box to input name, other and username*/
+form input[type="email"], /* box to input email */
+form input[type="tel"], /* box to input phone */
+form input[type="password"], /* box to input password */
+form input[type="confirm"], /* box to input confirmed password */
+form select {
+  padding: 8px;
+  border: 1px solid #aca7a1;
+  border-radius: 5px;
+  width: 100%;
+}
+
+/* radio buttons and checkboxes */
+form input[type="radio"],
+form input[type="checkbox"] {
+  margin-right: 6px;
+}
+
+form button {
+  background: #7b9e38;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 16px;
+  font-family: inherit; /* making "submit" the font as everything else */
+  margin-top: 10px;
+  cursor: pointer;
+  transition:  0.5s, color 0.5s;
+}
+
+form button:hover {
+  background: #5e7c2a;
+}
+
+form, table {
+  margin-top: 16px;
+  width: 100%;
+}
+table {
+  border-collapse: collapse;
+}
+th, td {
+  padding: 0.5rem;
+  border: 1px solid #e7e7e7;
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━ Signup ━━━━━━━━━━━━━━━━━━━━━ */
+.signup {
+  text-align: center;
+  font-size: 28px; 
+  margin-bottom: 20px; /* space between word and image */
+}
+.signup-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 400px;
+  margin: 30px auto;
+  background: transparent;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.signup-form button {
+  background: #7b9e38;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 16px;
+  font-family: inherit;
+  cursor: pointer;
+  transition:  0.5s, color 0.5s;
+}
+
+.signup-form button:hover {
+  background: #5e7c2a;
+}
+/* ━━━━━━━━━━━━━━━━━━━━━ Footer ━━━━━━━━━━━━━━━━━━━━━ */
+footer {
+  text-align: center;
+  background: #7b9e38;
+  color: white;
+  padding: 16px;
+  margin: 0 96px; 
+  transition:  0.5s, color 0.5s;
+}
+footer .social {
+  width: 40px;
+  margin: 0 15px;
+  transition: transform 0.3s, filter 0.3s; /* small grow aniamtion */
+}
+footer .social:hover {
+  transform: scale(1.2); /* grow slightly on hover */
+}

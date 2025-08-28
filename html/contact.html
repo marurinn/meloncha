@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact - Melon Cha</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<!-- ━━━━━━━━━━━━━━━━━━━━━ Header ━━━━━━━━━━━━━━━━━━━━━ --> 
+<body>
+  <header>
+    <img src="../images/originals/logo.png" alt="Logo" class="logo"> <!-- Logo --> 
+    <img src="../images/banner.png" alt="Banner" class="banner"> <!-- Banner --> 
+  </header>
+<!-- ━━━━━━━━━━━━━━━━━━━━━ Navigation ━━━━━━━━━━━━━━━━━━━━━ --> 
+<nav>
+  <a href="../index.html">Home</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="contact.html">Contact</a>
+</nav>
+<!-- ━━━━━━━━━━━━━━━━━━━━━ Contact form ━━━━━━━━━━━━━━━━━━━━━ --> 
+<main>
+  <h2 class="contact-us">Contact Us</h2>
+  <hr>
+  <form>
+    <label for="name">Name:</label>
+    <input type="text" id="name">
+
+    <label for="email">Email:</label>
+    <input type="email" id="email">
+
+    <label for="phone">Phone:</label>
+    <input type="tel" id="phone">
+
+    <!-- Radio buttons -->
+    <label>Reason for Contact:</label>
+    <label><input type="radio" name="reason" value="feedback"> Feedback</label> 
+    <label><input type="radio" name="reason" value="info"> Info</label>
+    <label><input type="radio" name="reason" value="order"> Order</label>
+
+    <label for="other">Other:</label>
+    <input type="text" id="other">
+
+    <label><input type="checkbox"> Subscribe to newsletter</label>
+
+    <label for="method">Preferred Contact Method:</label>
+    <select id="method"> <!-- Drop box -->
+      <option>Email</option> 
+      <option>Phone</option>
+    </select>
+
+    <button type="submit">Submit</button>
+  </form>
+
+  <!-- ━━━━━━━━━━━━━━━━━━━━━ Signup Section ━━━━━━━━━━━━━━━━━━━━━ -->
+  <h2 class="signup">Sign Up</h2>
+  <hr> <!-- Divider -->
+  <form>
+    <label for="user">Username:</label>
+    <input type="text" id="user" name="user">
+
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password"> <!-- Hides typing -->
+
+    <label for="confirm">Confirm Password:</label>
+    <input type="password" id="confirm" name="confirm"> <!-- Hides typing -->
+
+    <label>
+      <input type="checkbox" name="signup-newsletter"> Subscribe to newsletter
+    </label>
+
+    <button type="submit">Create Account</button>
+  </form>
+
+  <!-- ━━━━━━━━━━━━━━━━━━━━━ Business information ━━━━━━━━━━━━━━━━━━━━━ --> 
+  <h3>Business Information</h3>
+  <hr>
+  <table>
+    <tr><th>Admin Contact</th><td>Business owner name</td></tr>
+    <tr><th>Email</th><td>Businessowner@meloncha.com</td></tr>
+    <tr><th>Address</th><td>123 Melon rd, Melonvilla</td></tr>
+    <tr><th>Phone</th><td>0412 345 678</td></tr>
+  </table>
+</main>
+<!-- ━━━━━━━━━━━━━━━━━━━ Footer ━━━━━━━━━━━━━━━━━━ -->
+<footer>
+  <a href="https://www.facebook.com/login"><img src="../images/facebook.png" alt="Facebook" class="social"></a>
+  <a href="https://www.X.com/login"><img src="../images/X.png" alt="X" class="social"></a>
+  <a href="https://www.instagram.com/accounts/login"><img src="../images/instagram.png" alt="Instagram" class="social"></a>
+  <p>&copy; 2025 Maria Peach. All rights reserved.</p>
+</footer>
+</body>
+</html>
